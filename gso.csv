@@ -1,0 +1,55 @@
+document_title,department,urgency_level,pages,document_type
+Barangay Clearance Request,Records,Low,1,Clearance
+Police Clearance Request,Records,Low,1,Clearance
+Employment Clearance Application,Records,Low,1,Clearance
+Travel Clearance Request,Records,Low,1,Clearance
+Fire Safety Clearance,Records,Low,1,Clearance
+Residency Clearance Request,Records,Low,1,Clearance
+Community Clearance Form,Records,Low,1,Clearance
+Business Clearance Renewal,Records,Low,1,Clearance
+Visitor Clearance Request,Records,Low,1,Clearance
+ID Clearance Application,Records,Low,1,Clearance
+
+Business Permit Renewal,Business,High,4,Permit
+Building Permit Application,Engineering,High,5,Permit
+Vendor Permit Application,Business,High,4,Permit
+Construction Permit Request,Engineering,High,5,Permit
+Public Event Permit,Tourism,Medium,3,Permit
+Food Stall Permit Renewal,Business,Medium,3,Permit
+Waste Disposal Permit,Environment,High,4,Permit
+Tree Cutting Permit Request,Environment,Medium,3,Permit
+Market Stall Permit,Business,Medium,3,Permit
+Business Expansion Permit,Business,High,4,Permit
+
+Noise Complaint,Public Safety,Medium,2,Complaint
+Road Damage Complaint,Engineering,High,3,Complaint
+Water Leak Complaint,Utilities,High,3,Complaint
+Garbage Collection Complaint,Sanitation,Medium,2,Complaint
+Illegal Parking Complaint,Traffic,Medium,2,Complaint
+Flood Drainage Complaint,Engineering,High,3,Complaint
+Traffic Violation Complaint,Traffic,Medium,2,Complaint
+Public Disturbance Complaint,Public Safety,Medium,2,Complaint
+Street Light Complaint,Utilities,High,3,Complaint
+Sanitation Complaint,Sanitation,Medium,2,Complaint
+
+Birth Certificate Request,Civil Registry,Low,1,Certificate
+Marriage Certificate Request,Civil Registry,Low,1,Certificate
+Death Certificate Application,Civil Registry,Low,1,Certificate
+Income Certificate Request,Records,Low,1,Certificate
+Health Certificate Request,Health Services,Low,1,Certificate
+Residency Certificate Application,Records,Low,1,Certificate
+Medical Certificate Verification,Health Services,Low,1,Certificate
+Senior Citizen Certificate,Social Welfare,Low,1,Certificate
+Medical Record Certificate,Health Services,Low,1,Certificate
+Community Certificate Request,Records,Low,1,Certificate
+
+Health Assistance Request,Health Services,High,2,Request Letter
+Financial Aid Request,Social Welfare,High,2,Request Letter
+Scholarship Recommendation Letter,Education,Medium,2,Request Letter
+Road Repair Request,Engineering,High,2,Request Letter
+Street Cleaning Request,Sanitation,Medium,2,Request Letter
+Medical Assistance Letter,Health Services,High,2,Request Letter
+Water Connection Request,Utilities,Medium,2,Request Letter
+Community Cleanup Request,Sanitation,Medium,2,Request Letter
+School Support Request,Education,Medium,2,Request Letter
+Drainage Cleaning Request,Maintenance,Medium,2,Request Letter
